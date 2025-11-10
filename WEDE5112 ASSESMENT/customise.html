@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoStyle - Customise 3D</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">AutoStyle</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="customise.html">Customise</a>
+            <a href="enquire.html">Enquire</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <div id="car-container" style="width: 100%; height: 600px; position: relative;"></div>
+
+    <div style="position:absolute; top:80px; right:32px; background:rgba(30,30,30,0.95); color:#fff; border-radius:10px; box-shadow:0 0 15px #0008; padding:1.2rem 1.5rem; z-index:2000;">
+        <h3 style="margin-top:0;">Car Body Colour</h3>
+        <div style="margin-bottom:1em;">
+            <label>Car 1 (Untitled.glb):
+                <input type="color" id="color-car1" value="#ff0000" style="width:2.5em; height:2.5em; border:none; background:none; margin-left:0.5em;">
+            </label>
+        </div>
+        <div>
+            <label>Car 2 (video/Untitled.glb):
+                <input type="color" id="color-car2" value="#0000ff" style="width:2.5em; height:2.5em; border:none; background:none; margin-left:0.5em;">
+            </label>
+        </div>
+        <small style="color:#aaa;">(Only the body, hood, and roof will change colour)</small>
+    </div>
+
+    <script src="customise.js"></script> 
+
+</body>
+</html>

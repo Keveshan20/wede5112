@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: black;
+    color: #e7e7e7;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* GRADIENT AND LAYER BLUR EFFECT */
+.image.gradient {
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.layer-blur {
+    height: 0;
+    width: 30rem;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    box-shadow: 0 0 700px 15px white;
+    rotate: -30deg;
+    z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+    z-index: 999;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    font-weight: 300;
+}
+
+/* NAVIGATION FIX */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-left: -5%;
+}
+
+nav a {
+    color: #e7e7e7; /* default color for links */
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+    letter-spacing: 0.1rem;
+}
+
+nav a:hover {
+    color: #a7a7a7; /* light gray on hover */
+}
+
+/* SIGN-IN BUTTON FIX */
+.btn-signing {
+    background-color: #a7a7a7;
+    color: black; /* default text color */
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-signing:hover {
+    background-color: #e7e7e7;
+    color: black; /* ensures visible text on hover */
+}
+
+/* MAIN content */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(90vh - 6rem);
+}
+
+.content {
+    text-align: center;
+    max-width: 40rem;
+    margin-left: 10%;
+    z-index: 999;
+}
+
+.tag-box {
+    position: relative;
+    width: 18rem;
+    height: 2.5rem;
+    border-radius: 50px;
+    background: linear-gradient(to right, #656565, #7f42a7, #6600c5,
+    #5300a0, #757575, #a7a7a7);
+    background-size: 200%;
+    animation: animationGradient 2.5s linear infinite;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    text-align: center;
+    margin: 0 auto;
+}
+
+@keyframes animationGradient {
+    to {
+        background-position: 200%;
+    }
+}
+
+.tag-box .tag {
+    position: absolute;
+    inset: 3px 3px 3px 3px;
+    background-color: black;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.5s, color 0.5s, box-shadow 0.5s;
+    cursor: pointer;
+    color: #e7e7e7;
+}
+
+.tag-box .tag:hover {
+    background-color: #a7a7a7;
+    color: #5300a0;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+.tag-box .tag:hover,
+.tag-box .tag:hover * {
+    color: #5300a0;
+}
+
+.content h1 {
+    font-size: 4rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin: 2rem 0;
+    line-height: 1.2;
+    text-shadow: 0 0 10px rgba(128, 128, 128, 0.418);
+}
+
+.description {
+    font-size: 1.2rem;
+    letter-spacing: 0.05em;
+    max-width: 35rem;
+    color: white;
+    margin: 0 auto 3rem auto;
+}
+
+/* Consultant Text Color Change */
+.consultant-text {
+    color: #ffcc00; /* gold color */
+    font-weight: 600; /* optional: make it stand out */
+}
+
+/* Plans button section */
+.plans-section {
+    margin-top: 5rem; /* moved button lower */
+    display: flex;
+    justify-content: center;
+}
+
+.btn-get-started {
+    text-decoration: none;
+    border: 1px solid #2a2a2a;
+    padding: 0.7rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+    color: #e7e7e7;
+    background-color: rgba(128, 128, 128, 0.2); /* transparent gray */
+}
+
+.btn-get-started:hover {
+    background-color: rgba(128, 128, 128, 0.4); /* darker on hover */
+}
+
+.btn-signing-mian {
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+    padding: 0.6rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+
+.btn-signing-mian:hover {
+    background-color: gray;
+}
+
+
+/* HEADER CONTAINER */
+header {
+    display: flex;
+    justify-content: space-between; /* Logo left, button right */
+    align-items: center;
+    padding: 1rem 5rem;
+    z-index: 999;
+}
+
+/* LOGO */
+header h1.logo {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center; /* nav links in the middle */
+    flex: 1; /* allow nav to expand between logo and button */
+    gap: 3rem;
+}
+
+/* SIGN-IN BUTTON */
+.btn-signing {
+    display: none; /* hide by default */
+}
+
+/* Show SIGN IN button only on homepage */
+body.home .btn-signing {
+    display: inline-block;
+}
+
+
+.hero-video {
+    width: 400px;      /* make it smaller */
+    height: auto;      /* keeps proportions */
+    display: block;    /* so margin works */
+    /* `margin-left: center` is invalid CSS — use `auto` to push right/center */
+    margin-left: auto; /* pushes it to the right */
+    margin-right: 20px; /* adds some spacing from the edge */
+    border-radius: 12px; /* optional: gives rounded corners */
+}
+
+/* ======================================= */
+/* NEW: 3D CAR CUSTOMISATION PAGE STYLES */
+/* ======================================= */
+
+/* Uses main tag in HTML */
+.customise-layout {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+    padding: 2rem 5rem;
+    gap: 3rem; 
+    min-height: 80vh; 
+}
+
+/* 3D Model Container */
+#car-container {
+    flex-grow: 1; 
+    max-width: 70%; 
+    height: 600px; 
+    border: 1px solid #333333; 
+    border-radius: 10px;
+    background-color: #222222; 
+    /* Ensures the canvas inside fills the container */
+    overflow: hidden; 
+}
+
+/* Controls Panel */
+.customise-controls {
+    width: 300px; 
+    padding: 1.5rem;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.customise-controls h3 {
+    text-align: center;
+    color: #ffcc00;
+    margin-bottom: 1.5rem;
+}
+
+/* Ensure the canvas inside the container fills it perfectly */
+#car-container canvas {
+    display: block; 
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoStyle - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Add these inline fixes in case your style.css hides the map */
+    body.contact {
+      position: relative;
+      overflow-x: hidden;
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      background-color: #000;
+    }
+
+    .container {
+      position: relative;
+      z-index: 5;
+      padding: 2rem;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #ff0000;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ff0000;
+    }
+
+    .tag-box {
+      margin-bottom: 1rem;
+    }
+
+    .tag span {
+      background: #ff0000;
+      color: #fff;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .description {
+      margin-bottom: 1.5rem;
+      color: #ccc;
+    }
+
+    form {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      margin-bottom: 2rem;
+    }
+
+    form p {
+      margin-bottom: 1rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+
+    button {
+      background-color: #ff0000;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #cc0000;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 450px;
+      border: 0;
+      border-radius: 12px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .image.gradient,
+    .layer-blur {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .image.gradient {
+      object-fit: cover;
+      z-index: 1;
+      opacity: 0.3;
+    }
+
+    .layer-blur {
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 2;
+      backdrop-filter: blur(5px);
+    }
+
+    .content {
+      position: relative;
+      z-index: 5;
+    }
+  </style>
+</head>
+<body class="contact">
+  <img class="image gradient" src="gradient.png" alt="gradient" />
+  <div class="layer-blur"></div>
+
+  <div class="container">
+    <header>
+      <h1 class="logo">AutoStyle</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="customise.html">Customise</a>
+        <a href="enquire.html">Enquire</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="content">
+        <div class="tag-box">
+          <div class="tag"><span>CONTACT</span></div>
+        </div>
+
+        <h1>Contact Us</h1>
+        <p class="description">
+          Have questions or need assistance? Get in touch with us through the
+          form below.
+        </p>
+
+        <form action="#" method="post">
+          <p>
+            <label for="name"><strong>Full Name:</strong></label><br />
+            <input type="text" id="name" name="name" required />
+          </p>
+
+          <p>
+            <label for="email"><strong>Email Address:</strong></label><br />
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="phone"><strong>Phone Number:</strong></label><br />
+            <input type="tel" id="phone" name="phone" />
+          </p>
+
+          <p>
+            <label for="message"><strong>Your Message:</strong></label><br />
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+
+          <p><button type="submit">Send Message</button></p>
+        </form>
+
+        <!-- ✅ Updated Google Maps Embed -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3446.4505179077727!2d31.06764467538976!3d-29.72489691811993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef705eeb33663bb%3A0xf0c6ddbef5eb1e9f!2sCMH%20Toyota%20Umhlanga!5e0!3m2!1sen!2sza!4v1731820000000!5m2!1sen!2sza"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
